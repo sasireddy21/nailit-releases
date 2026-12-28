@@ -1,5 +1,5 @@
 {
-  "version": "1.9.19",
+  "version": "1.9.23",
   "url": "https://nailit-ai.com/download",
-  "notes": "New home at nailit-ai.com, plus stability improvements."
+  "notes": "Dark mode for the dashboard, a cleaner shared look with the website, and Manage plan now opens the Account page directly."
 }
