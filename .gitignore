@@ -1,0 +1,13 @@
+# This repo serves exactly three files to users:
+#   - NailIt-Setup.exe  (the installer the website download button points at)
+#   - latest.json       (the in-app auto-updater feed)
+#   - README.md
+# Allowlist pattern: ignore EVERYTHING, then un-ignore only those files. This makes `git add .`
+# safe by construction — a stray download, backup, secret, or OS file can never be committed here.
+*
+
+# Un-ignore the files this repo is allowed to contain:
+!/NailIt-Setup.exe
+!/latest.json
+!/README.md
+!/.gitignore
