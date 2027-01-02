@@ -1,5 +1,6 @@
-﻿{
+{
+    "version":  "1.9.32",
     "url":  "https://nailit-ai.com/download",
-    "version":  "1.9.31",
-    "notes":  "Improvements and fixes."
+    "notes":  "Improvements and fixes.",
+    "sha256":  "B2DD41F6D41913DEED22FC84149BBECCF42C1431834F647FB213ACABF0FB0244"
 }
